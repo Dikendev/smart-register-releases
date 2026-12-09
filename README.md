@@ -1,5 +1,10 @@
 # Smart Register — instaladores
 
+> [!CAUTION]
+> **O Smart Register foi descontinuado.** O app funciona somente até **14/12/2026**. Migre para o [Portal de Terceiros](https://terceiro.consistemapp.com.br/), a ferramenta oficial da Consistem para registrar seus horários.
+>
+> Não haverá versões novas nem correções. A v1.0.5 é a última e mostra este aviso no próprio app.
+
 Este repositório guarda apenas os **instaladores** do Smart Register e os arquivos que o app usa para se **atualizar sozinho**. O código-fonte não fica aqui.
 
 O Smart Register registra o ponto numa planilha Google, funciona sem internet (envia as batidas quando a conexão volta) e reserva refeições no Gercon.
